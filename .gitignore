@@ -1,0 +1,46 @@
+
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+config/.env
+
+# Data files - keep directory structure, exclude datasets
+data/raw/
+data/processed/
+data/archive/
+
+# Model artifacts
+models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pth
+*.pt
+
+# Generated reports and large outputs
+reports/figures/
+reports/ml/
+*.pbix
+*.pbit
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
