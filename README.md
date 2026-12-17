@@ -1,7 +1,7 @@
-# Marisight Intelligence
+# Maritime-Intelligence
 ### An End-to-End Maritime Intelligence & Analytics Platform
 
-**Marisight Intelligence** is an integrated data analytics platform designed to transform global maritime datasets into meaningful operational insights through data engineering, business intelligence, and machine learning.
+**Maritime-Intelligence** is an integrated data analytics platform designed to transform global maritime datasets into meaningful operational insights through data engineering, business intelligence, and machine learning.
 
 The platform combines vessel activity, port operations, fishing activity, international trade, and weather-ocean data to provide a unified view of maritime operations.
 
@@ -143,4 +143,4 @@ Data Analytics | Python | SQL | Power BI | Machine Learning
 
 ---
 
-*Marisight Intelligence — Turning Maritime Data into Actionable Intelligence.*git add README.md
+*Maritime-Intelligence — Turning Maritime Data into Actionable Intelligence.*git add README.md
